@@ -126,7 +126,7 @@ The plugin requires a Lampa version that provides the `infuse_build_url` event.
 | Where | Source of the link |
 | --- | --- |
 | A file of a torrent opened through TorrServer (the **Action** menu) | The parser's magnet when the torrent was opened from the parser list, so its trackers are kept; otherwise a magnet built from the TorrServer info hash, named after the torrent's folder |
-| A release in the parser results | `MagnetUri`, a magnet in `Link`, or a magnet built from `InfoHash` ([LampaParser](https://github.com/dcip3/DCIP3.LampaParser) sends it for rows that keep a `/dl/` link) |
+| A release in the parser results | `MagnetUri`, a magnet in `Link`, or a magnet built from `InfoHash` ([LampaParser](https://github.com/dcip3/lampa-parser) sends it for rows that keep a `/dl/` link) |
 | A torrent in **My torrents** | A magnet built from its info hash and name |
 
 A release with only a `.torrent` download link gets **Copy .torrent link** instead. That link is
