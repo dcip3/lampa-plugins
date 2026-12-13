@@ -1,4 +1,4 @@
-# Lampa Plugins
+<h1 align="center">Lampa Plugins</h1>
 
 Small, dependency-free plugins for [Lampa](https://github.com/yumata/lampa-source). Each one is a
 single file that loads on its own, so install only the ones you need.
