@@ -1,6 +1,6 @@
 # Contributing
 
-Use Node.js 22 (see `.nvmrc`) for the checks. The plugins have no dependencies and no build
+Use Node.js 26 (see `.nvmrc`) for the checks. The plugins have no dependencies and no build
 step: each `.js` file at the repository root is served as it is by GitHub Pages.
 Install [Gitleaks](https://github.com/gitleaks/gitleaks#installing) and enable hooks:
 
